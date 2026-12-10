@@ -1,26 +1,26 @@
-# Cappy Dark — True OLED Black + Hyper-Purple & Matrix Green Hacker Theme
+# Cappy Dark — High-Contrast OLED Black + Deep LED Purple & Green Hacker Theme
 # Compatible with Rex and Ghostty
 
 background = #000000
-foreground = #f3eeff
-cursor-color = #00ff66
+foreground = #ffffff
+cursor-color = #00e652
 cursor-text = #000000
-selection-background = #3b1266
+selection-background = #380e66
 selection-foreground = #ffffff
 
-palette = 0=#1a102b
-palette = 1=#ff2a6d
-palette = 2=#00ff66
-palette = 3=#ffe600
-palette = 4=#4d7cfe
-palette = 5=#bf40ff
-palette = 6=#00f0ff
-palette = 7=#d8ccf0
-palette = 8=#6b5599
-palette = 9=#ff5c8f
-palette = 10=#39ff14
-palette = 11=#fff05a
-palette = 12=#7aa2ff
-palette = 13=#df73ff
-palette = 14=#5cf6ff
+palette = 0=#1a0f2e
+palette = 1=#e60039
+palette = 2=#00c848
+palette = 3=#e6b400
+palette = 4=#2e6bff
+palette = 5=#a626ff
+palette = 6=#00bdd6
+palette = 7=#e8e0f7
+palette = 8=#8068b0
+palette = 9=#ff1f57
+palette = 10=#00e652
+palette = 11=#ffd000
+palette = 12=#528bff
+palette = 13=#c24dff
+palette = 14=#00e1ff
 palette = 15=#ffffff

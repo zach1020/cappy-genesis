@@ -1,8 +1,8 @@
 # Cappy Dark
 
-**True `#000000` OLED dark theme with hyper-purple neon, radioactive matrix green, and high-voltage cyberpunk accents.**
+**High-contrast `#000000` OLED dark theme with deep, saturated LED-diode purple, green, and cyberpunk hardware highlights.**
 
-Built for zero-glow OLED blacks and ultra-crisp neon contrast across your terminal (**Rex**, **Ghostty**, **iTerm2**) and **Obsidian**.
+Built for zero-glow OLED blacks, maximum text legibility (`#FFFFFF` on `#000000`), and pure non-pastel LED diode colors across your terminal (**Rex**, **Ghostty**, **iTerm2**) and **Obsidian**.
 
 ---
 
@@ -23,26 +23,30 @@ Built for zero-glow OLED blacks and ultra-crisp neon contrast across your termin
 | Role | Hex | Preview |
 | :--- | :--- | :--- |
 | Void Background (True OLED Black) | `#000000` | ![#000000](https://placehold.co/18x18/000000/000000.png) |
-| Abyss Surface (Code / Inputs / Modals) | `#05030A` | ![#05030A](https://placehold.co/18x18/05030A/05030A.png) |
-| Panel Surface (Active Tab / Cards) | `#0A0614` | ![#0A0614](https://placehold.co/18x18/0A0614/0A0614.png) |
-| Elevated Surface (Menus / Popovers) | `#120B22` | ![#120B22](https://placehold.co/18x18/120B22/120B22.png) |
-| Selection Background | `#3B1266` | ![#3B1266](https://placehold.co/18x18/3B1266/3B1266.png) |
+| Abyss Surface (Code / Inputs / Modals) | `#05020A` | ![#05020A](https://placehold.co/18x18/05020A/05020A.png) |
+| Panel Surface (Active Tab / Cards) | `#0A0514` | ![#0A0514](https://placehold.co/18x18/0A0514/0A0514.png) |
+| Elevated Surface (Menus / Popovers) | `#120A24` | ![#120A24](https://placehold.co/18x18/120A24/120A24.png) |
+| Selection Background | `#380E66` | ![#380E66](https://placehold.co/18x18/380E66/380E66.png) |
 
-### Neon Hacker Highlights
+### High-Contrast Deep LED Diode Highlights
 | Role | Hex | Preview |
 | :--- | :--- | :--- |
-| **Hyper-Purple Neon** (Primary Accent / H1 / Keywords) | `#BF40FF` | ![#BF40FF](https://placehold.co/18x18/BF40FF/BF40FF.png) |
-| **Laser Purple** (Bright Accent / Links) | `#DF73FF` | ![#DF73FF](https://placehold.co/18x18/DF73FF/DF73FF.png) |
-| **Matrix Hacker Green** (Cursor / Tags / H2 / Success) | `#00FF66` | ![#00FF66](https://placehold.co/18x18/00FF66/00FF66.png) |
-| **Radioactive Green** (Bright ANSI Green / Inline Code) | `#39FF14` | ![#39FF14](https://placehold.co/18x18/39FF14/39FF14.png) |
-| **Laser Cyan** (Functions / External Links / H3) | `#00F0FF` | ![#00F0FF](https://placehold.co/18x18/00F0FF/00F0FF.png) |
-| **Electric Blue** (Types / ANSI Blue) | `#4D7CFE` | ![#4D7CFE](https://placehold.co/18x18/4D7CFE/4D7CFE.png) |
-| **Acid Volt Yellow** (Bold / Operators / H4 / Warnings) | `#FFE600` | ![#FFE600](https://placehold.co/18x18/FFE600/FFE600.png) |
-| **Plasma Orange** (Strings / H5) | `#FF7A00` | ![#FF7A00](https://placehold.co/18x18/FF7A00/FF7A00.png) |
-| **Neon Crimson** (Errors / Numbers / H6) | `#FF2A6D` | ![#FF2A6D](https://placehold.co/18x18/FF2A6D/FF2A6D.png) |
-| **Primary Foreground** | `#F3EEFF` | ![#F3EEFF](https://placehold.co/18x18/F3EEFF/F3EEFF.png) |
-| **Muted Lavender** | `#A78BFA` | ![#A78BFA](https://placehold.co/18x18/A78BFA/A78BFA.png) |
-| **Dim Ultraviolet** (Comments) | `#6B5599` | ![#6B5599](https://placehold.co/18x18/6B5599/6B5599.png) |
+| **Deep UV LED Purple** (Primary Accent / ANSI 5) | `#A626FF` | ![#A626FF](https://placehold.co/18x18/A626FF/A626FF.png) |
+| **Bright LED Purple** (H1 / Links / ANSI 13) | `#C24DFF` | ![#C24DFF](https://placehold.co/18x18/C24DFF/C24DFF.png) |
+| **Deep LED Green** (ANSI 2 / Checkboxes / Graph) | `#00C848` | ![#00C848](https://placehold.co/18x18/00C848/00C848.png) |
+| **Bright LED Green** (Cursor / Tags / H2 / ANSI 10) | `#00E652` | ![#00E652](https://placehold.co/18x18/00E652/00E652.png) |
+| **Deep LED Cyan** (ANSI 6) | `#00BDD6` | ![#00BDD6](https://placehold.co/18x18/00BDD6/00BDD6.png) |
+| **Bright LED Cyan** (Functions / External Links / H3 / ANSI 14) | `#00E1FF` | ![#00E1FF](https://placehold.co/18x18/00E1FF/00E1FF.png) |
+| **Deep LED Blue** (ANSI 4) | `#2E6BFF` | ![#2E6BFF](https://placehold.co/18x18/2E6BFF/2E6BFF.png) |
+| **Bright LED Blue** (Types / ANSI 12) | `#528BFF` | ![#528BFF](https://placehold.co/18x18/528BFF/528BFF.png) |
+| **Deep LED Amber Yellow** (ANSI 3) | `#E6B400` | ![#E6B400](https://placehold.co/18x18/E6B400/E6B400.png) |
+| **Bright LED Gold** (Bold / Operators / H4 / ANSI 11) | `#FFD000` | ![#FFD000](https://placehold.co/18x18/FFD000/FFD000.png) |
+| **Deep LED Orange** (Strings / H5) | `#F06400` | ![#F06400](https://placehold.co/18x18/F06400/F06400.png) |
+| **Deep LED Crimson** (ANSI 1 / Errors) | `#E60039` | ![#E60039](https://placehold.co/18x18/E60039/E60039.png) |
+| **Bright LED Crimson** (Numbers / H6 / ANSI 9) | `#FF1F57` | ![#FF1F57](https://placehold.co/18x18/FF1F57/FF1F57.png) |
+| **Primary Foreground (21:1 Contrast)** | `#FFFFFF` | ![#FFFFFF](https://placehold.co/18x18/FFFFFF/FFFFFF.png) |
+| **Muted Lavender** | `#B5A0DE` | ![#B5A0DE](https://placehold.co/18x18/B5A0DE/B5A0DE.png) |
+| **Dim Ultraviolet** (Comments / ANSI 8) | `#8068B0` | ![#8068B0](https://placehold.co/18x18/8068B0/8068B0.png) |
 
 ---
 
@@ -87,7 +91,7 @@ cappy-dark/
 ├── palette.json                        # Source-of-truth hex palette
 ├── obsidian/
 │   ├── manifest.json                   # Obsidian theme manifest
-│   └── theme.css                       # Obsidian OLED CSS theme
+│   └── theme.css                       # Obsidian high-contrast OLED CSS theme
 ├── terminal/
 │   ├── ghostty/
 │   │   └── Cappy Dark                  # Ghostty & Rex theme
