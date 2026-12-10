@@ -280,6 +280,14 @@ body {
   --metadata-input-text-color: var(--cd-fg-bright);
   --metadata-property-background-hover: rgba(142, 68, 236, 0.18);
   --metadata-property-background-active: rgba(39, 201, 72, 0.18);
+
+  /* PDF Viewer — Forced OLED Void + EVA-01 Hairline Framing */
+  --pdf-background: var(--cd-void);
+  --pdf-page-background: var(--cd-void);
+  --pdf-sidebar-background: var(--cd-void);
+  --pdf-shadow: 0 0 0 1px rgba(142, 68, 236, 0.42), 0 4px 20px rgba(0, 0, 0, 0.95);
+  --pdf-spread-shadow: 0 0 0 1px rgba(142, 68, 236, 0.36);
+  --pdf-thumbnail-shadow: 0 0 0 1px rgba(142, 68, 236, 0.48);
 }
 
 /* ==========================================================================
@@ -571,4 +579,88 @@ body {
   border: none;
   height: 1px;
   background: linear-gradient(90deg, transparent, var(--cd-purple-bright), var(--cd-green-bright), var(--cd-orange), transparent);
+}
+
+/* ==========================================================================
+   PDF Viewer — Forced OLED Black + NERV Phosphor Green (#000000 / #4BE862)
+   Applies across full PDF tabs, sidebar thumbnails, and inline ![[file.pdf]]
+   embeds. Handles both default mode and Obsidian's "Adapt to theme" toggle
+   without double-inverting.
+   ========================================================================== */
+
+.theme-dark .pdf-container,
+.theme-dark .pdf-viewer-container,
+.theme-dark .pdf-sidebar-container,
+.theme-dark .pdf-toolbar {
+  background-color: var(--cd-void);
+}
+
+.theme-dark .pdf-toolbar {
+  border-bottom: 1px solid rgba(142, 68, 236, 0.4);
+}
+
+.theme-dark .pdf-findbar {
+  background-color: var(--cd-abyss);
+  border-bottom: 1px solid rgba(142, 68, 236, 0.48);
+}
+
+/* Isolate each PDF page canvas and apply exact #4BE862 phosphor multiply tint */
+.theme-dark .pdf-container .pdfViewer .canvasWrapper,
+.theme-dark .pdf-embed .canvasWrapper {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--cd-void);
+}
+
+.theme-dark .pdf-container .pdfViewer .canvasWrapper::after,
+.theme-dark .pdf-embed .canvasWrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--cd-green-bright);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Default PDF rendering (Obsidian "Adapt to theme" OFF): white -> #000000, ink -> #FFFFFF -> #4BE862 */
+.theme-dark .pdf-container:not(.mod-themed) .pdfViewer .canvasWrapper canvas,
+.theme-dark .pdf-embed:not(:has(.pdf-container.mod-themed)) > .canvasWrapper canvas {
+  filter: grayscale(1) invert(1) contrast(1.06);
+}
+
+/* Obsidian "Adapt to theme" ON: canvas is already JS-inverted to dark bg; grayscale only to avoid double-invert */
+.theme-dark .pdf-container.mod-themed .pdfViewer .canvasWrapper canvas,
+.theme-dark .pdf-embed:has(.pdf-container.mod-themed) > .canvasWrapper canvas {
+  filter: grayscale(1) contrast(1.06);
+}
+
+/* Sidebar Thumbnails (pure CSS filter preserves Obsidian's ::before/::after shadow & page badges) */
+.theme-dark .pdf-container:not(.mod-themed) .pdf-sidebar-container img.thumbnailImage {
+  filter: grayscale(1) invert(1) contrast(1.06) brightness(0.65) sepia(1) hue-rotate(76deg) saturate(3) brightness(0.95);
+}
+
+.theme-dark .pdf-container.mod-themed .pdf-sidebar-container img.thumbnailImage {
+  filter: grayscale(1) contrast(1.06) brightness(0.65) sepia(1) hue-rotate(76deg) saturate(3) brightness(0.95);
+}
+
+.theme-dark .pdf-sidebar-container .thumbnail.selected {
+  border-color: var(--cd-green-bright);
+  box-shadow: 0 0 12px rgba(75, 232, 98, 0.32);
+}
+
+.theme-dark .pdf-sidebar-container .thumbnail:after {
+  background-color: var(--cd-panel);
+  color: var(--cd-green-bright);
+  border: 1px solid rgba(142, 68, 236, 0.45);
+}
+
+/* Keep selectable PDF text & search highlights crisp in EVA-01 Violet / MAGI Orange */
+.theme-dark .pdf-container .textLayer ::selection {
+  background: rgba(142, 68, 236, 0.48);
+}
+
+.theme-dark .pdf-container .textLayer .highlight {
+  --highlight-bg-color: rgba(240, 106, 26, 0.36);
+  --highlight-selected-bg-color: rgba(142, 68, 236, 0.56);
 }

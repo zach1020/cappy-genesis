@@ -61,6 +61,7 @@ Built for true zero-glow OLED blacks, crisp high-contrast legibility, and a cohe
    cp obsidian/manifest.json obsidian/theme.css "/path/to/your/vault/.obsidian/themes/Cappy Genesis/"
    ```
 2. Open **Obsidian → Settings → Appearance → Themes**, choose **Cappy Genesis**, and make sure Base color scheme is set to **Dark**.
+3. **Forced OLED Dark PDFs**: Built in automatically — all PDF tabs, inline `![[file.pdf]]` embeds, and sidebar thumbnails render in **NERV Phosphor Green** (`#4BE862`) on true `#000000` OLED black (whether Obsidian's *Adapt to theme* toggle is on or off).
 
 ### Rex Terminal
 1. Copy the theme file into `~/.config/rex/themes/`:
