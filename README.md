@@ -8,12 +8,14 @@ Built for true zero-glow OLED blacks, crisp high-contrast legibility, and a cohe
 
 ## Screenshots
 
-> _Coming soon — drop screenshots into [`screenshots/`](./screenshots/) once final tweaks are locked in._
+### Obsidian — Editor, Callouts, Syntax & Local Graph
+![Cappy Genesis — Obsidian Showcase](./screenshots/obsidian.png)
 
-<!--
-![Terminal Showcase](./screenshots/terminal.png)
-![Obsidian Showcase](./screenshots/obsidian.png)
--->
+### Terminal — Rex, Ghostty & iTerm2 (ANSI 16, Code & Diffs)
+![Cappy Genesis — Terminal Showcase](./screenshots/terminal.png)
+
+### Obsidian — Graph View & Command Palette
+![Cappy Genesis — Obsidian Graph & Command Palette](./screenshots/obsidian-graph.png)
 
 ---
 
@@ -97,7 +99,10 @@ cappy-genesis/
 │   │   └── Cappy Genesis                  # Ghostty & Rex theme
 │   └── iterm2/
 │       └── Cappy Genesis.itermcolors      # iTerm2 color preset
-└── screenshots/                        # Showcase screenshots (coming soon)
+└── screenshots/                        # Showcase screenshots
+    ├── obsidian.png                    # Obsidian workspace & syntax showcase
+    ├── terminal.png                    # Terminal ANSI, code & diff showcase
+    └── obsidian-graph.png              # Obsidian graph view & command palette
 ```
 
 ---
