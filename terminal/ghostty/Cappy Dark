@@ -1,26 +1,26 @@
-# Cappy Dark — High-Contrast OLED Black + Deep LED Purple & Green Hacker Theme
+# Cappy Dark — High-Contrast OLED Black (EVA-01 & NERV MAGI Neon Palette)
 # Compatible with Rex and Ghostty
 
 background = #000000
-foreground = #ffffff
-cursor-color = #00e652
+foreground = #f5f2ff
+cursor-color = #4be862
 cursor-text = #000000
-selection-background = #380e66
+selection-background = #321b54
 selection-foreground = #ffffff
 
-palette = 0=#1a0f2e
-palette = 1=#e60039
-palette = 2=#00c848
-palette = 3=#e6b400
-palette = 4=#2e6bff
-palette = 5=#a626ff
-palette = 6=#00bdd6
-palette = 7=#e8e0f7
-palette = 8=#8068b0
-palette = 9=#ff1f57
-palette = 10=#00e652
-palette = 11=#ffd000
-palette = 12=#528bff
-palette = 13=#c24dff
-palette = 14=#00e1ff
+palette = 0=#171124
+palette = 1=#e0314b
+palette = 2=#27c948
+palette = 3=#e6a817
+palette = 4=#3a7dff
+palette = 5=#8e44ec
+palette = 6=#18b8c9
+palette = 7=#e4def2
+palette = 8=#736496
+palette = 9=#ff4d6a
+palette = 10=#4be862
+palette = 11=#ffc43d
+palette = 12=#639bff
+palette = 13=#b275ff
+palette = 14=#3adcf0
 palette = 15=#ffffff
