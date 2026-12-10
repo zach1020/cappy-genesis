@@ -1,4 +1,4 @@
-# Cappy Dark
+# Cappy Genesis
 
 **High-contrast `#000000` OLED dark theme inspired by Neon Genesis Evangelion (EVA-01 & NERV MAGI).**
 
@@ -53,50 +53,50 @@ Built for true zero-glow OLED blacks, crisp high-contrast legibility, and a cohe
 ## Installation
 
 ### Obsidian
-1. Copy `obsidian/` into your vault's `.obsidian/themes/Cappy Dark/` folder:
+1. Copy `obsidian/` into your vault's `.obsidian/themes/Cappy Genesis/` folder:
    ```bash
-   mkdir -p "/path/to/your/vault/.obsidian/themes/Cappy Dark"
-   cp obsidian/manifest.json obsidian/theme.css "/path/to/your/vault/.obsidian/themes/Cappy Dark/"
+   mkdir -p "/path/to/your/vault/.obsidian/themes/Cappy Genesis"
+   cp obsidian/manifest.json obsidian/theme.css "/path/to/your/vault/.obsidian/themes/Cappy Genesis/"
    ```
-2. Open **Obsidian → Settings → Appearance → Themes**, choose **Cappy Dark**, and make sure Base color scheme is set to **Dark**.
+2. Open **Obsidian → Settings → Appearance → Themes**, choose **Cappy Genesis**, and make sure Base color scheme is set to **Dark**.
 
 ### Rex Terminal
 1. Copy the theme file into `~/.config/rex/themes/`:
    ```bash
    mkdir -p ~/.config/rex/themes
-   cp "terminal/ghostty/Cappy Dark" ~/.config/rex/themes/
+   cp "terminal/ghostty/Cappy Genesis" ~/.config/rex/themes/
    ```
 2. Import and activate it via Rex CLI or Settings:
    ```bash
-   rex do client.theme.import path="$HOME/.config/rex/themes/Cappy Dark"
+   rex do client.theme.import path="$HOME/.config/rex/themes/Cappy Genesis"
    ```
 
 ### Ghostty
-1. Copy `terminal/ghostty/Cappy Dark` into `~/.config/ghostty/themes/`.
+1. Copy `terminal/ghostty/Cappy Genesis` into `~/.config/ghostty/themes/`.
 2. Add to `~/.config/ghostty/config`:
    ```ini
-   theme = Cappy Dark
+   theme = Cappy Genesis
    ```
 
 ### iTerm2
 1. Open **iTerm2 → Settings → Profiles → Colors → Color Presets… → Import…**
-2. Select `terminal/iterm2/Cappy Dark.itermcolors`, then choose **Cappy Dark** from the presets dropdown.
+2. Select `terminal/iterm2/Cappy Genesis.itermcolors`, then choose **Cappy Genesis** from the presets dropdown.
 
 ---
 
 ## Repository Structure
 
 ```text
-cappy-dark/
+cappy-genesis/
 ├── palette.json                        # Source-of-truth hex palette
 ├── obsidian/
 │   ├── manifest.json                   # Obsidian theme manifest
 │   └── theme.css                       # Obsidian high-contrast OLED CSS theme
 ├── terminal/
 │   ├── ghostty/
-│   │   └── Cappy Dark                  # Ghostty & Rex theme
+│   │   └── Cappy Genesis                  # Ghostty & Rex theme
 │   └── iterm2/
-│       └── Cappy Dark.itermcolors      # iTerm2 color preset
+│       └── Cappy Genesis.itermcolors      # iTerm2 color preset
 └── screenshots/                        # Showcase screenshots (coming soon)
 ```
 
