@@ -1,0 +1,567 @@
+/* ==========================================================================
+   Cappy Dark — Obsidian Theme
+   True #000000 OLED void with hyper-purple neon, matrix hacker green,
+   and high-voltage cyberpunk syntax & UI highlights.
+   https://github.com/zach1020/cappy-dark
+   ========================================================================== */
+
+body {
+  /* Core OLED Void Surfaces */
+  --cd-void: #000000;
+  --cd-abyss: #05030a;
+  --cd-panel: #0a0614;
+  --cd-elevated: #120b22;
+  --cd-selection: #3b1266;
+  --cd-border: rgba(191, 64, 255, 0.22);
+  --cd-border-strong: rgba(191, 64, 255, 0.55);
+
+  /* Text Hierarchy */
+  --cd-fg: #f3eeff;
+  --cd-fg-bright: #ffffff;
+  --cd-fg-muted: #a78bfa;
+  --cd-fg-dim: #6b5599;
+
+  /* Radioactive Neon Highlights */
+  --cd-purple: #bf40ff;
+  --cd-purple-bright: #df73ff;
+  --cd-green: #00ff66;
+  --cd-green-bright: #39ff14;
+  --cd-cyan: #00f0ff;
+  --cd-cyan-bright: #5cf6ff;
+  --cd-blue: #4d7cfe;
+  --cd-blue-bright: #7aa2ff;
+  --cd-red: #ff2a6d;
+  --cd-red-bright: #ff5c8f;
+  --cd-yellow: #ffe600;
+  --cd-yellow-bright: #fff05a;
+  --cd-orange: #ff7a00;
+
+  /* Monospace stack */
+  --font-monospace-theme: "JetBrains Mono", "Fira Code", "SF Mono", Menlo, Monaco, Consolas, monospace;
+
+  /* Primary Obsidian Accent HSL (#BF40FF — Hyper-Purple Neon) */
+  --accent-h: 280;
+  --accent-s: 100%;
+  --accent-l: 63%;
+}
+
+/* ==========================================================================
+   OLED Dark Mode Variables
+   ========================================================================== */
+
+.theme-dark {
+  color-scheme: dark;
+
+  /* Semantic Color Palette (Callouts, Canvas, Graph, Properties) */
+  --color-red: #ff2a6d;
+  --color-red-rgb: 255, 42, 109;
+  --color-orange: #ff7a00;
+  --color-orange-rgb: 255, 122, 0;
+  --color-yellow: #ffe600;
+  --color-yellow-rgb: 255, 230, 0;
+  --color-green: #00ff66;
+  --color-green-rgb: 0, 255, 102;
+  --color-cyan: #00f0ff;
+  --color-cyan-rgb: 0, 240, 255;
+  --color-blue: #4d7cfe;
+  --color-blue-rgb: 77, 124, 254;
+  --color-purple: #bf40ff;
+  --color-purple-rgb: 191, 64, 255;
+  --color-pink: #df73ff;
+  --color-pink-rgb: 223, 115, 255;
+
+  /* Base Grayscale Remapped to Pure OLED Black -> Deep Ultraviolet */
+  --color-base-00: #000000;
+  --color-base-05: #000000;
+  --color-base-10: #05030a;
+  --color-base-20: #0a0614;
+  --color-base-25: #120b22;
+  --color-base-30: #1a102b;
+  --color-base-35: #261445;
+  --color-base-40: #3b1266;
+  --color-base-50: #6b5599;
+  --color-base-60: #8c70c7;
+  --color-base-70: #a78bfa;
+  --color-base-100: #ffffff;
+
+  /* Pure #000000 OLED Primary Surfaces */
+  --background-primary: var(--cd-void);
+  --background-primary-alt: var(--cd-abyss);
+  --background-secondary: var(--cd-void);
+  --background-secondary-alt: var(--cd-abyss);
+
+  --background-modifier-hover: rgba(191, 64, 255, 0.16);
+  --background-modifier-active-hover: rgba(191, 64, 255, 0.28);
+  --background-modifier-border: var(--cd-border);
+  --background-modifier-border-hover: var(--cd-border-strong);
+  --background-modifier-border-focus: var(--cd-green);
+  --background-modifier-form-field: var(--cd-abyss);
+  --background-modifier-form-field-hover: var(--cd-panel);
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.85);
+  --background-modifier-cover: rgba(0, 0, 0, 0.84);
+  --background-modifier-error: var(--cd-red);
+  --background-modifier-error-rgb: 255, 42, 109;
+  --background-modifier-error-hover: var(--cd-red-bright);
+  --background-modifier-success: var(--cd-green);
+  --background-modifier-success-rgb: 0, 255, 102;
+  --background-modifier-message: var(--cd-elevated);
+
+  /* Text */
+  --text-normal: var(--cd-fg);
+  --text-muted: var(--cd-fg-muted);
+  --text-faint: var(--cd-fg-dim);
+  --text-on-accent: #ffffff;
+  --text-on-accent-inverted: #000000;
+  --text-error: var(--cd-red);
+  --text-warning: var(--cd-yellow);
+  --text-success: var(--cd-green);
+  --text-accent: var(--cd-purple-bright);
+  --text-accent-hover: var(--cd-green);
+  --text-selection: rgba(191, 64, 255, 0.38);
+  --text-highlight-bg: rgba(0, 255, 102, 0.22);
+  --text-highlight-bg-active: rgba(191, 64, 255, 0.38);
+
+  /* Interactive Controls */
+  --interactive-normal: var(--cd-panel);
+  --interactive-hover: var(--cd-elevated);
+  --interactive-accent: var(--cd-purple);
+  --interactive-accent-hsl: 280, 100%, 63%;
+  --interactive-accent-hover: var(--cd-green);
+
+  /* Matrix Hacker Green Caret */
+  --caret-color: var(--cd-green);
+
+  /* Workspace Chrome — Pure OLED Void */
+  --titlebar-background: var(--cd-void);
+  --titlebar-background-focused: var(--cd-void);
+  --titlebar-text-color: var(--cd-fg-muted);
+  --titlebar-text-color-focused: var(--cd-fg-bright);
+
+  --ribbon-background: var(--cd-void);
+  --ribbon-background-collapsed: var(--cd-void);
+  --icon-color: var(--cd-fg-dim);
+  --icon-color-hover: var(--cd-green);
+  --icon-color-active: var(--cd-purple-bright);
+  --icon-color-focused: var(--cd-fg-bright);
+
+  --tab-container-background: var(--cd-void);
+  --tab-background-active: var(--cd-panel);
+  --tab-text-color: var(--cd-fg-dim);
+  --tab-text-color-active: var(--cd-fg-bright);
+  --tab-text-color-focused: var(--cd-fg-bright);
+  --tab-text-color-focused-active: var(--cd-fg-bright);
+  --tab-text-color-focused-active-current: var(--cd-fg-bright);
+  --tab-outline-color: rgba(191, 64, 255, 0.2);
+  --tab-divider-color: rgba(191, 64, 255, 0.14);
+
+  --divider-color: rgba(191, 64, 255, 0.22);
+  --divider-color-hover: var(--cd-green);
+
+  --status-bar-background: var(--cd-void);
+  --status-bar-text-color: var(--cd-fg-muted);
+  --status-bar-border-color: rgba(191, 64, 255, 0.28);
+
+  /* Modals, Popovers, Prompts & Menus */
+  --modal-background: var(--cd-abyss);
+  --modal-border-color: rgba(191, 64, 255, 0.45);
+  --prompt-background: var(--cd-abyss);
+  --prompt-border-color: rgba(191, 64, 255, 0.6);
+  --popover-background: var(--cd-panel);
+  --shadow-l: 0 0 32px rgba(191, 64, 255, 0.22), 0 8px 28px rgba(0, 0, 0, 0.9);
+  --shadow-s: 0 0 14px rgba(191, 64, 255, 0.16), 0 2px 10px rgba(0, 0, 0, 0.85);
+
+  /* File Explorer & Navigation */
+  --nav-item-color: #d8ccf0;
+  --nav-item-color-hover: var(--cd-green);
+  --nav-item-color-active: var(--cd-fg-bright);
+  --nav-item-color-selected: var(--cd-fg-bright);
+  --nav-item-background-hover: rgba(0, 255, 102, 0.09);
+  --nav-item-background-active: rgba(191, 64, 255, 0.22);
+  --nav-item-background-selected: rgba(191, 64, 255, 0.32);
+  --nav-collapse-icon-color: var(--cd-purple);
+  --nav-collapse-icon-color-collapsed: var(--cd-green);
+  --nav-indentation-guide-color: rgba(191, 64, 255, 0.25);
+
+  /* Indent Guides */
+  --indentation-guide-color: rgba(191, 64, 255, 0.2);
+  --indentation-guide-color-active: rgba(0, 255, 102, 0.65);
+
+  /* Scrollbars */
+  --scrollbar-bg: var(--cd-void);
+  --scrollbar-thumb-bg: rgba(191, 64, 255, 0.35);
+  --scrollbar-active-thumb-bg: var(--cd-green);
+
+  /* Headings — Hyper-Purple -> Matrix Green -> Cyber Neon Spectrum */
+  --inline-title-color: var(--cd-purple-bright);
+  --h1-color: var(--cd-purple-bright);
+  --h2-color: var(--cd-green);
+  --h3-color: var(--cd-cyan);
+  --h4-color: var(--cd-yellow);
+  --h5-color: var(--cd-orange);
+  --h6-color: var(--cd-red);
+
+  /* Inline Formatting */
+  --bold-color: var(--cd-yellow);
+  --italic-color: var(--cd-purple-bright);
+
+  /* Links */
+  --link-color: var(--cd-purple-bright);
+  --link-color-hover: var(--cd-green);
+  --link-unresolved-color: rgba(255, 42, 109, 0.72);
+  --link-external-color: var(--cd-cyan);
+  --link-external-color-hover: var(--cd-green-bright);
+  --link-decoration: none;
+  --link-decoration-hover: underline;
+
+  /* Lists & Checkboxes */
+  --list-marker-color: var(--cd-green);
+  --list-marker-color-hover: var(--cd-purple-bright);
+  --list-marker-color-collapsed: var(--cd-yellow);
+  --checkbox-color: var(--cd-green);
+  --checkbox-color-hover: var(--cd-green-bright);
+  --checkbox-border-color: var(--cd-purple);
+  --checkbox-border-color-hover: var(--cd-green);
+  --checkbox-marker-color: #000000;
+  --checklist-done-color: var(--cd-fg-dim);
+
+  /* Tags — Radioactive Matrix Green Pills */
+  --tag-color: var(--cd-green);
+  --tag-color-hover: #000000;
+  --tag-background: rgba(0, 255, 102, 0.1);
+  --tag-background-hover: var(--cd-green);
+  --tag-border-color: rgba(0, 255, 102, 0.4);
+  --tag-border-color-hover: var(--cd-green);
+  --tag-border-width: 1px;
+
+  /* Blockquotes */
+  --blockquote-border-color: var(--cd-purple);
+  --blockquote-border-thickness: 3px;
+  --blockquote-background-color: var(--cd-abyss);
+  --blockquote-color: #d8ccf0;
+
+  /* Horizontal Rules */
+  --hr-color: rgba(191, 64, 255, 0.35);
+
+  /* Tables */
+  --table-header-background: var(--cd-panel);
+  --table-header-background-hover: var(--cd-elevated);
+  --table-header-color: var(--cd-green);
+  --table-border-color: rgba(191, 64, 255, 0.25);
+  --table-row-even-background: rgba(191, 64, 255, 0.04);
+  --table-row-background-hover: rgba(0, 255, 102, 0.08);
+
+  /* Code & Syntax Highlighting */
+  --code-background: var(--cd-abyss);
+  --code-normal: var(--cd-fg);
+  --code-comment: var(--cd-fg-dim);
+  --code-function: var(--cd-cyan);
+  --code-important: var(--cd-red);
+  --code-keyword: var(--cd-purple-bright);
+  --code-operator: var(--cd-yellow);
+  --code-property: var(--cd-green);
+  --code-punctuation: #9b84c7;
+  --code-string: var(--cd-orange);
+  --code-tag: var(--cd-green-bright);
+  --code-value: var(--cd-red-bright);
+
+  /* Graph View — Neon Constellations in Pure OLED Void */
+  --graph-line: rgba(191, 64, 255, 0.26);
+  --graph-node: var(--cd-green);
+  --graph-node-unresolved: rgba(255, 42, 109, 0.65);
+  --graph-node-focused: var(--cd-purple-bright);
+  --graph-node-tag: var(--cd-cyan);
+  --graph-node-attachment: var(--cd-yellow);
+  --graph-text: var(--cd-fg-bright);
+
+  /* Properties / Frontmatter */
+  --metadata-background: var(--cd-abyss);
+  --metadata-border-color: rgba(191, 64, 255, 0.25);
+  --metadata-label-text-color: var(--cd-fg-muted);
+  --metadata-input-text-color: var(--cd-fg);
+  --metadata-property-background-hover: rgba(191, 64, 255, 0.14);
+  --metadata-property-background-active: rgba(0, 255, 102, 0.14);
+}
+
+/* ==========================================================================
+   OLED Neon Polish & Hacker Aesthetics
+   ========================================================================== */
+
+/* Active Tab — Hyper-Purple Neon Underglow on Pure Black */
+.theme-dark .workspace-tab-header.is-active {
+  background-color: var(--cd-panel);
+  border-bottom: 2px solid var(--cd-purple);
+  box-shadow: 0 2px 12px -2px rgba(191, 64, 255, 0.45);
+}
+
+.theme-dark .workspace-tab-header:not(.is-active):hover .workspace-tab-header-inner {
+  background-color: rgba(191, 64, 255, 0.14);
+  color: var(--cd-green);
+}
+
+/* Active Nav Item Left Neon Rail */
+.theme-dark .nav-file-title.is-active {
+  border-left: 2px solid var(--cd-green);
+  box-shadow: inset 12px 0 18px -12px rgba(0, 255, 102, 0.35);
+}
+
+/* Vault Root Folder Title */
+.theme-dark .workspace-leaf-content[data-type="file-explorer"] .nav-folder.mod-root > .nav-folder-title {
+  color: var(--cd-green);
+  letter-spacing: 0.03em;
+}
+
+/* Context Menus */
+.theme-dark .menu {
+  background-color: var(--cd-abyss);
+  border: 1px solid rgba(191, 64, 255, 0.5);
+  box-shadow: 0 0 24px rgba(191, 64, 255, 0.22), 0 6px 20px rgba(0, 0, 0, 0.92);
+}
+
+.theme-dark .menu-item.selected:not(.is-disabled):not(.is-label) {
+  background-color: rgba(191, 64, 255, 0.28);
+  color: var(--cd-green);
+}
+
+/* Inputs & Search */
+.theme-dark input[type="text"],
+.theme-dark input[type="search"],
+.theme-dark input[type="email"],
+.theme-dark input[type="password"],
+.theme-dark input[type="number"],
+.theme-dark textarea,
+.theme-dark select.dropdown {
+  background-color: var(--cd-abyss);
+  border: 1px solid rgba(191, 64, 255, 0.35);
+  color: var(--cd-fg-bright);
+}
+
+.theme-dark input[type="text"]:focus,
+.theme-dark input[type="search"]:focus,
+.theme-dark textarea:focus,
+.theme-dark select.dropdown:focus {
+  border-color: var(--cd-green);
+  box-shadow: 0 0 0 2px rgba(0, 255, 102, 0.25);
+}
+
+/* Primary Buttons — Hyper-Purple -> Matrix Green Neon Hover */
+.theme-dark button.mod-cta {
+  background-color: var(--cd-purple);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 0 14px rgba(191, 64, 255, 0.35);
+  transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+}
+
+.theme-dark button.mod-cta:hover {
+  background-color: var(--cd-green);
+  color: #000000;
+  box-shadow: 0 0 18px rgba(0, 255, 102, 0.55);
+}
+
+/* Headings Neon Glow + Gradient Accent Bars */
+.theme-dark .inline-title,
+.theme-dark .markdown-rendered h1,
+.theme-dark .HyperMD-header-1 {
+  text-shadow: 0 0 18px rgba(191, 64, 255, 0.42);
+}
+
+.theme-dark .markdown-rendered h1 {
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, var(--cd-purple), var(--cd-green), transparent) 1;
+  padding-bottom: 0.25em;
+}
+
+.theme-dark .markdown-rendered h2,
+.theme-dark .HyperMD-header-2 {
+  text-shadow: 0 0 14px rgba(0, 255, 102, 0.32);
+}
+
+.theme-dark .markdown-rendered h2 {
+  border-bottom: 1px solid rgba(0, 255, 102, 0.25);
+  padding-bottom: 0.18em;
+}
+
+.theme-dark .markdown-rendered h3,
+.theme-dark .HyperMD-header-3 {
+  text-shadow: 0 0 12px rgba(0, 240, 255, 0.28);
+}
+
+/* Editor Active Line & Line Numbers */
+.theme-dark .cm-s-obsidian .cm-active.cm-line {
+  background-color: rgba(191, 64, 255, 0.08);
+}
+
+.theme-dark .cm-gutters {
+  background-color: var(--cd-void);
+  border-right: 1px solid rgba(191, 64, 255, 0.16);
+}
+
+.theme-dark .cm-lineNumbers .cm-gutterElement {
+  color: rgba(107, 85, 153, 0.72);
+}
+
+.theme-dark .cm-lineNumbers .cm-activeLineGutter {
+  color: var(--cd-green);
+  text-shadow: 0 0 8px rgba(0, 255, 102, 0.5);
+}
+
+/* Inline Code & Code Blocks */
+.theme-dark .markdown-rendered code:not(pre > code),
+.theme-dark .cm-s-obsidian span.cm-inline-code {
+  background-color: var(--cd-panel);
+  color: var(--cd-green-bright);
+  border: 1px solid rgba(0, 255, 102, 0.28);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+
+.theme-dark .markdown-rendered pre,
+.theme-dark .HyperMD-codeblock-bg {
+  background-color: var(--cd-abyss);
+  border: 1px solid rgba(191, 64, 255, 0.3);
+  border-radius: 6px;
+}
+
+/* Syntax Highlighting Tokens (CodeMirror 6 & Prism Reading Mode) */
+.theme-dark .cm-s-obsidian span.cm-comment,
+.theme-dark .token.comment,
+.theme-dark .token.prolog,
+.theme-dark .token.doctype,
+.theme-dark .token.cdata {
+  color: var(--cd-fg-dim);
+  font-style: italic;
+}
+
+.theme-dark .cm-s-obsidian span.cm-string,
+.theme-dark .cm-s-obsidian span.cm-string-2,
+.theme-dark .token.string,
+.theme-dark .token.char,
+.theme-dark .token.template-string {
+  color: var(--cd-orange);
+}
+
+.theme-dark .cm-s-obsidian span.cm-keyword,
+.theme-dark .token.keyword {
+  color: var(--cd-purple-bright);
+}
+
+.theme-dark .cm-s-obsidian span.cm-operator,
+.theme-dark .token.operator,
+.theme-dark .token.attr-name {
+  color: var(--cd-yellow);
+}
+
+.theme-dark .cm-s-obsidian span.cm-callee,
+.theme-dark .token.function {
+  color: var(--cd-cyan);
+}
+
+.theme-dark .cm-s-obsidian span.cm-property,
+.theme-dark .cm-s-obsidian span.cm-tag,
+.theme-dark .token.property,
+.theme-dark .token.tag,
+.theme-dark .token.selector {
+  color: var(--cd-green);
+}
+
+.theme-dark .cm-s-obsidian span.cm-variable,
+.theme-dark .cm-s-obsidian span.cm-variable-2,
+.theme-dark .cm-s-obsidian span.cm-def,
+.theme-dark .token.variable {
+  color: var(--cd-fg-bright);
+}
+
+.theme-dark .cm-s-obsidian span.cm-variable-3,
+.theme-dark .cm-s-obsidian span.cm-type,
+.theme-dark .token.class-name,
+.theme-dark .token.builtin {
+  color: var(--cd-blue-bright);
+}
+
+.theme-dark .cm-s-obsidian span.cm-number,
+.theme-dark .cm-s-obsidian span.cm-atom,
+.theme-dark .token.number,
+.theme-dark .token.boolean,
+.theme-dark .token.constant,
+.theme-dark .token.regex {
+  color: var(--cd-red-bright);
+}
+
+/* Markdown Formatting Markers */
+.theme-dark .cm-formatting {
+  color: rgba(191, 64, 255, 0.65);
+}
+
+.theme-dark .cm-formatting-list {
+  color: var(--cd-green);
+}
+
+/* Blockquotes */
+.theme-dark .markdown-rendered blockquote {
+  border-radius: 0 6px 6px 0;
+  padding: 0.65em 1.1em;
+  box-shadow: inset 6px 0 18px -10px rgba(191, 64, 255, 0.35);
+}
+
+/* Callouts */
+.theme-dark .callout {
+  background-color: rgba(var(--callout-color), 0.08);
+  border: 1px solid rgba(var(--callout-color), 0.38);
+  border-left: 4px solid rgb(var(--callout-color));
+  border-radius: 6px;
+}
+
+/* Properties / Frontmatter */
+.theme-dark .metadata-container {
+  border: 1px solid rgba(191, 64, 255, 0.28);
+  border-radius: 8px;
+  padding: 0.75em 1em;
+}
+
+/* Command Palette & Quick Switcher */
+.theme-dark .prompt {
+  background-color: var(--cd-abyss);
+  border: 1px solid var(--cd-purple);
+  box-shadow: 0 0 36px rgba(191, 64, 255, 0.28), 0 8px 32px rgba(0, 0, 0, 0.95);
+}
+
+.theme-dark .prompt-input-container {
+  background-color: var(--cd-void);
+  border-bottom: 1px solid rgba(191, 64, 255, 0.35);
+}
+
+.theme-dark .suggestion-item.is-selected {
+  background-color: rgba(191, 64, 255, 0.25);
+  color: var(--cd-fg-bright);
+  border-left: 2px solid var(--cd-green);
+}
+
+.theme-dark .suggestion-highlight {
+  color: var(--cd-green);
+  font-weight: 700;
+}
+
+/* Search Matches */
+.theme-dark .search-result-file-matched-text {
+  background-color: rgba(0, 255, 102, 0.24);
+  color: var(--cd-green-bright);
+}
+
+/* Status Bar */
+.theme-dark .status-bar {
+  border-top: 1px solid rgba(191, 64, 255, 0.3);
+}
+
+/* Settings Modal Active Tab */
+.theme-dark .vertical-tab-nav-item.is-active {
+  background-color: rgba(191, 64, 255, 0.22);
+  color: var(--cd-green);
+  border-left: 2px solid var(--cd-green);
+}
+
+/* Horizontal Rule Neon Gradient */
+.theme-dark .markdown-rendered hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--cd-purple), var(--cd-green), transparent);
+}
