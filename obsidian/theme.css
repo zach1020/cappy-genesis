@@ -655,12 +655,34 @@ body {
   border: 1px solid rgba(142, 68, 236, 0.45);
 }
 
-/* Keep selectable PDF text & search highlights crisp in EVA-01 Violet / MAGI Orange */
-.theme-dark .pdf-container .textLayer ::selection {
-  background: rgba(142, 68, 236, 0.48);
+/* Keep selectable PDF text, search matches, & linked selections crisp over #000000 OLED void.
+   PDF.js defaults .textLayer to low opacity / multiply blend (designed for white pages),
+   which vanishes against #000000. Screen blend + full opacity keeps highlights luminous
+   while leaving the underlying #4BE862 phosphor text razor-sharp. */
+.theme-dark .pdf-container .textLayer,
+.theme-dark .pdf-embed .textLayer {
+  mix-blend-mode: screen;
+  opacity: 1;
 }
 
-.theme-dark .pdf-container .textLayer .highlight {
-  --highlight-bg-color: rgba(240, 106, 26, 0.36);
-  --highlight-selected-bg-color: rgba(142, 68, 236, 0.56);
+.theme-dark .pdf-container .textLayer ::selection,
+.theme-dark .pdf-embed .textLayer ::selection {
+  background: rgba(142, 68, 236, 0.65);
+  color: transparent;
+}
+
+.theme-dark .pdf-container .textLayer br::selection,
+.theme-dark .pdf-embed .textLayer br::selection {
+  background: transparent;
+}
+
+.theme-dark .pdf-container .textLayer .highlight,
+.theme-dark .pdf-embed .textLayer .highlight {
+  --highlight-bg-color: rgba(240, 106, 26, 0.55);
+  --highlight-selected-bg-color: rgba(142, 68, 236, 0.72);
+}
+
+.theme-dark .pdf-container .textLayer .mod-focused,
+.theme-dark .pdf-embed .textLayer .mod-focused {
+  background-color: rgba(240, 106, 26, 0.55);
 }
